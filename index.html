@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="LeetTrack - Track LeetCode problem-solving progress, difficulty breakdown, submissions, ranking, and daily progress."
+    />
+    <title>LeetTrack — LeetCode Progress Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="page-wrapper">
+      <section class="dashboard-container" aria-labelledby="app-title">
+        <header class="dashboard-header">
+          <h1 id="app-title" class="app-title">LeetTrack</h1>
+        </header>
+
+        <!-- Search Form -->
+        <form id="search-form" class="search-section" novalidate>
+          <label for="user-input" class="search-label"
+            >Enter your username below:</label
+          >
+          <div class="search-input-row">
+            <input
+              type="text"
+              id="user-input"
+              name="username"
+              class="search-input"
+              placeholder="e.g. lakshayk12"
+              autocomplete="username"
+              spellcheck="false"
+              aria-describedby="feedback-message"
+            />
+            <button type="submit" id="search-btn" class="search-button">
+              Search
+            </button>
+          </div>
+        </form>
+
+        <!-- Loading Indicator -->
+        <div
+          id="loading-indicator"
+          class="loading-indicator hidden"
+          role="status"
+          aria-live="polite"
+        >
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="loading-text">Fetching LeetCode stats...</span>
+        </div>
+
+        <!-- Error / Feedback Banner -->
+        <div
+          id="feedback-message"
+          class="error-banner hidden"
+          role="alert"
+          aria-live="assertive"
+        ></div>
+
+        <!-- Results Section (hidden until a valid profile is loaded) -->
+        <section
+          id="stats-container"
+          class="stats-container hidden"
+          aria-label="User Statistics"
+        >
+          <!-- Circular Progress Indicators -->
+          <div class="progress-row" aria-label="Solved Problems by Difficulty">
+            <div
+              class="progress-circle easy-circle"
+              id="easy-circle"
+              role="progressbar"
+              aria-label="Easy problems solved"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            >
+              <div class="progress-inner">
+                <span id="easy-label" class="progress-count">0/0</span>
+                <span class="progress-title">Easy</span>
+              </div>
+            </div>
+
+            <div
+              class="progress-circle medium-circle"
+              id="medium-circle"
+              role="progressbar"
+              aria-label="Medium problems solved"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            >
+              <div class="progress-inner">
+                <span id="medium-label" class="progress-count">0/0</span>
+                <span class="progress-title">Medium</span>
+              </div>
+            </div>
+
+            <div
+              class="progress-circle hard-circle"
+              id="hard-circle"
+              role="progressbar"
+              aria-label="Hard problems solved"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            >
+              <div class="progress-inner">
+                <span id="hard-label" class="progress-count">0/0</span>
+                <span class="progress-title">Hard</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Statistics Cards Grid -->
+          <div
+            id="stats-cards"
+            class="stats-cards-grid"
+            aria-label="Submission Statistics"
+          ></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
