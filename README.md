@@ -61,7 +61,7 @@ LeetTrack uses a two-step local architecture so it queries **LeetCode's official
 
 ## Usage Instructions
 
-1. Type a valid LeetCode username (for example, `lakshayk12` or `lee215`) into the input field.
+1. Type a valid LeetCode username into the input field.
 2. Press **Enter** or click **Search**.
 3. View the difficulty progress rings, submission cards, global ranking, acceptance rate, and daily progress summary.
 4. Reopen the page later to automatically reload your last searched profile and compare against your previous daily snapshot.
